@@ -198,9 +198,29 @@ app.get('/download', async (req, res) => {
   } catch (error) {
     res.status(502).json({ error: error.message });
   }
+app.get('/api/videos', (req, res) => {
+  res.json([
+    {
+      id: 1,
+      title: "Test Video",
+      videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      thumbnail: "https://picsum.photos/400/600?random=1",
+      user: "gsky"
+    },
+    {
+      id: 2,
+      title: "Test Video 2",
+      videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      thumbnail: "https://picsum.photos/400/600?random=2",
+      user: "gsky"
+    }
+  ]);
+});
 });
 
 const port = Number(process.env.PORT) || 3000;
 app.listen(port, '0.0.0.0', () => {
   console.log(`Gsky backend running on port ${port}`);
 });
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, ...
