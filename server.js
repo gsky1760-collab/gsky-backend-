@@ -222,5 +222,4 @@ const port = Number(process.env.PORT) || 3000;
 app.listen(port, '0.0.0.0', () => {
   console.log(`Gsky backend running on port ${port}`);
 });
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, ...
+
