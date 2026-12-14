@@ -9,7 +9,7 @@ app.use(express.json({ limit: '1mb' }));
 
 const API_KEY = process.env.GEMINI_API_KEY;
 const API_BASE = 'https://generativelanguage.googleapis.com/v1beta';
-const MODEL = process.env.VEO_MODEL || 'veo-2.0-generate-001'
+const MODEL = process.env.VEO_MODEL || 'veo-3.0-fast-generate-001'
 
 function checkKey(res) {
   if (!API_KEY) {
