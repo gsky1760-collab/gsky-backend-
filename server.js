@@ -5,7 +5,7 @@ app.use(cors());
 app.use(express.json());
 
 const API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = 'veo-3.0-generate-preview';
+const MODEL = 'veo-3.1-generate-preview';
 const API_BASE = 'https://generativelanguage.googleapis.com/v1beta';
 
 app.post('/generate', async (req, res) => {
